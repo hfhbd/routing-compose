@@ -65,7 +65,7 @@ kotlin {
         }
         wasmJsMain {
             dependencies {
-                implementation("org.jetbrains.kotlinx:kotlinx-browser:0.5.0")
+                implementation("org.jetbrains.kotlinx:kotlinx-browser:0.6.1")
             }
         }
 
